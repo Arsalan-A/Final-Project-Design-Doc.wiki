@@ -54,7 +54,7 @@ N/A
 * View Controllers
 
 1. TakeVideo View Controller
-2  PresentVideo View Controller
+2.  PresentVideo View Controller
 
 * Other Classes
 
