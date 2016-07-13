@@ -44,7 +44,7 @@ Users will be able to use the app with a tap of a button. The initial View will 
 #### External services
 1. Facial Recognition API
 2. Core Image
-3 OpenCV (Optional)
+3. OpenCV (Optional)
 
 #### Views, View Controllers, and other Classes
 * Views
