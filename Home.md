@@ -57,7 +57,6 @@ N/A
 2  PresentVideo View Controller
 
 * Other Classes
-  * [list any other classes you will need]
 
 1. API Caller class
 2. Storing API data class 
@@ -71,7 +70,6 @@ N/A
 ---
 
 ### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
 _planing your app_
