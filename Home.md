@@ -21,14 +21,12 @@
 
 #### Objective
 
-The app will give drivers a safe driving experience, by giving a real time feedback to the driver. The app will alarm the drivers if they suddenly fall asleep while driving. 
- 
+This app an enhanced alarm clock.  
 #### Audience
-Anyone who is able to drive. 
+people who have trouble waking up.
 #### Experience
 
-Users will be able to use the app with a tap of a button. The initial View will have a button which will allow users to take real time video and get feedback based on their eye movement. 
-
+This app will allow users to setup an alarm and stop it through facial features. 
 
 [Back to top ^](#)
 
@@ -37,14 +35,16 @@ Users will be able to use the app with a tap of a button. The initial View will 
 ### Technical
 
 #### Screens
-1. Initial Screen - Directions and one button. 
-2. Recording Screen
-3. Alert Screen
+1. Inital Screen - Add  an alarm 
+2. Choose the time you want the alarm for
+3. Show the current alarms
+4. Stop the alarm
 
 #### External services
-1. Facial Recognition API
-2. Core Image
-3. OpenCV (Optional)
+
+1. Core Image
+2. Avfoundation  
+3. Notification Center
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -53,13 +53,14 @@ N/A
 
 * View Controllers
 
-1. TakeVideo View Controller
-2.  PresentVideo View Controller
+1. Set an Alarm View Contoroller
+2. Show Alarm View Controller
+3. Camera Preview Controller
 
 * Other Classes
 
-1. API Caller class
-2. Storing API data class 
+1. Core Image
+2. User Defaults
 
 #### Data models
 
@@ -74,17 +75,17 @@ N/A
 #### Week 1
 _planing your app_
 
-* Find a reliable Face detection API so the app can depend on.
+* Create a simple alarm clock
 
 #### Week 2
 _finishing a usable build_
-* Setup the API requests and return data.
+* Add facial recognition features
 
 #### Week 3
-* Setup the Video Feed and pass Data to the API.
+* Improve the UI
 
 #### Week 4
-* Testing a simple working version of the APP 
+* Have a working version of the app
 
 #### Week 5
 _starting the polish_
