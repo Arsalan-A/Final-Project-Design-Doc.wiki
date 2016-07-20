@@ -85,16 +85,10 @@ _finishing a usable build_
 * Improve the UI
 
 #### Week 4
-* Have a working version of the app
-
-#### Week 5
-_starting the polish_
+* _starting the polish_
 1. Finish Creating an Interactive UI.
 2. Perform the final edits.
 3. User Testing
-
-#### Week 6
-_submitting to the App Store_
 
 * Present the final product and ship it to the app store
 
